@@ -1,0 +1,5 @@
+[
+  { "name": "North plot", "place": "Agra", "lat": 27.18, "lon": 78.01, "crop": "potato", "stage": "vegetative" },
+  { "name": "Mustard strip", "place": "Hisar", "lat": 29.15, "lon": 75.72, "crop": "mustard", "stage": "flowering" },
+  { "name": "Tomato nursery", "place": "Ludhiana", "lat": 30.9, "lon": 75.85, "crop": "nursery", "stage": "seedling" }
+]

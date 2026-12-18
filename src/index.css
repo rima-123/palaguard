@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #14212b;
+  --color-ink-soft: #3c4a55;
+  --color-muted: #6a7680;
+  --color-paper: #f6f4ee;
+  --color-card: #fffdf8;
+  --color-line: #dcd6c8;
+  --color-frost: #2a6a8a;
+  --color-frost-soft: #dcecf3;
+  --color-ice: #9fd0e6;
+  --color-safe: #2f6f47;
+  --color-safe-soft: #e2efe5;
+  --color-watch: #8a6400;
+  --color-watch-soft: #f6ebc8;
+  --color-high: #b24a10;
+  --color-high-soft: #f8e0d0;
+  --color-severe: #96202a;
+  --color-severe-soft: #f5d9db;
+  --font-sans: ui-sans-serif, system-ui, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Devanagari", sans-serif;
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Noto Serif Devanagari", serif;
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3 {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+}
+.num {
+  font-variant-numeric: tabular-nums;
+}
+:focus-visible {
+  outline: 2px solid var(--color-frost);
+  outline-offset: 2px;
+}
+.sim-stripes {
+  background-image: repeating-linear-gradient(135deg, #f6ebc8 0 10px, #efe0ae 10px 20px);
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

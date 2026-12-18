@@ -1,0 +1,10 @@
+{
+  "version": "2.0",
+  "routeKey": "POST /assess",
+  "rawPath": "/assess",
+  "rawQueryString": "",
+  "headers": { "content-type": "application/json", "x-device-id": "sample-device-0123456789" },
+  "requestContext": { "http": { "method": "POST", "path": "/assess" } },
+  "body": "{\"lat\":27.18,\"lon\":78.01,\"crop\":\"potato\",\"stage\":\"vegetative\",\"scenario\":\"severe-frost\"}",
+  "isBase64Encoded": false
+}
