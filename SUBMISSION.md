@@ -72,13 +72,12 @@ Serverless and pay-per-request throughout. Forecasts are fetched per grid cell, 
 
 ## Challenges faced
 
-_Edit this to match what actually happened to you. Starting points that are true of the build:_
-
-- Choosing a model simple enough to explain to a farmer and still sensitive to the right drivers.
-- Handling local time correctly: nights cross midnight, and a check made at 2 AM must still show the night in progress.
-- Keeping one codebase that runs both locally and on Lambda without mocks leaking into production code.
-- Deciding what not to build: SMS delivery in India needs DLT registration, so alerts stay in-app.
-- Being disciplined about labelling simulated data.
+- **Local AWS setup.** Getting AWS SAM local, Docker and DynamoDB Local to work together took the most time. The Lambda function runs inside a container, so it cannot reach a local database without an explicit endpoint setting.
+- **A misleading status bar.** While testing with SAM local, the app showed "Connected to AWS" although nothing was deployed. We learned that a status message must be checked against what is really running, and we state clearly in the video that the project runs locally.
+- **Keeping the model explainable.** We wanted a frost model that a farmer or agronomist can check, so we kept it to a few clear rules instead of a black box.
+- **Time handling.** Nights cross midnight, so a check made at 2 AM must still show the night in progress.
+- **Being honest about demo data.** There was no real frost night during the hackathon, so we added simulated scenarios and labelled them on screen and in the API response.
+- **The three-minute video limit.** Our first voice recording was too long, so we had to tighten and re-record parts of it.
 
 ## Future scope
 
@@ -88,16 +87,15 @@ Sensor calibration and published error; agronomist-reviewed thresholds; WhatsApp
 
 Required by the rules ("AI coding tools are allowed. List the ones you used in the writeup").
 
-- **Claude (Anthropic)**: idea research and selection, code, tests and documentation.
-- _Add any other tools you used while reviewing or deploying (for example an IDE assistant)._
+- **Claude (Anthropic)**: idea research and selection, code, tests, documentation, and demo video assembly (screen capture, captions, audio merge). The voice-over was recorded by the team.
 
 The product itself contains no generative AI.
 
 ## Links
 
-- GitHub repository: `https://github.com/<your-username>/palaguard` ← TODO
-- Live deployment URL (optional): `https://main.<id>.amplifyapp.com` ← TODO
-- Demo video (YouTube, public or unlisted): ← TODO
+- GitHub repository: https://github.com/rima-123/palaguard
+- Demo video (YouTube, unlisted): https://youtu.be/5gV1zFsVqUg
+- Live deployment: not deployed to the cloud. The project runs locally with AWS SAM CLI.
 
 ---
 
