@@ -133,7 +133,7 @@ export function assessNight(night, criticalC, sunsetByDate = {}) {
   // White (hoar) frost: air is moist enough that ice crystals form on the leaf.
   // Black frost: air too dry for visible ice, tissue freezes with no warning.
   let frostType = null;
-  if (min.canopyC <= 0) frostType = min.dewC >= min.canopyC - 0.5 ? 'hoar' : 'black';
+  if (min.canopyC <= 0 && level !== 'none') frostType = min.dewC >= min.canopyC - 0.5 ? 'hoar' : 'black';
 
   const avg = (k) => hours.reduce((s, h) => s + h[k], 0) / hours.length;
 
